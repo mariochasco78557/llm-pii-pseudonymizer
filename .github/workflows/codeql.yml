@@ -16,6 +16,9 @@ concurrency:
 
 jobs:
   analyze:
+    # Code scanning uploads need GitHub Advanced Security on private repos,
+    # so this job only runs once the repository is public.
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:

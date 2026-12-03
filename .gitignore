@@ -2,7 +2,7 @@
 .env
 .env.*
 !.env.example
-vault/
+/vault/
 *.age
 *.age.lock
 identity*.txt

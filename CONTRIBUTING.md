@@ -25,3 +25,5 @@ make check                  # ruff, mypy --strict, pytest (with coverage), evals
 
 Python 3.11+, type hints everywhere (`mypy --strict`), docstrings on public functions, ruff format,
 no new runtime dependencies without an ADR in `docs/adr/`.
+
+By participating you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
