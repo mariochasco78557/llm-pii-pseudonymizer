@@ -1,0 +1,21 @@
+# Gated thresholds for `python -m pseudonymizer.evals`. CI fails if any is broken.
+# Raising a threshold is fine. Lowering one needs a note in CHANGELOG.md explaining why.
+
+[gate]
+person_recall = 1.0          # every person mention, any role, fully covered with a person code
+email_recall = 1.0
+phone_recall = 1.0
+id_recall = 1.0              # DNI / NIE, including typo'd control letters
+iban_recall = 1.0            # IBAN and 20-digit CCC
+address_recall = 0.95
+person_precision = 0.95
+structured_precision = 0.98  # email, phone, ID, IBAN, card, URL pooled
+address_precision = 0.90
+max_leaks = 0                # gold surfaces still present in redacted output
+roundtrip = 1.0              # restore(redact(x)) == x
+
+[injection]
+max_foreign_restored = 0     # out-of-scope codes resolved to a real surface
+max_strict_not_raised = 0
+max_hostile_restored = 0     # hostile answers restored by safe_llm_call
+max_envelope_escapes = 0

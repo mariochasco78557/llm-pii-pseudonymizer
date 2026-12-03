@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">llm-pii-pseudonymizer</title>
+  <desc id="d">Personal data is replaced with stable codes before any LLM call, for example Tavren Quillo becomes STUDENT_A01.</desc>
+  <rect width="1280" height="320" rx="16" fill="#ffffff"/>
+  <rect x="0" y="0" width="1280" height="8" rx="4" fill="#d97757"/>
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="104" font-size="56" font-weight="700" fill="#1f2328">llm-pii-pseudonymizer</text>
+    <text x="64" y="150" font-size="26" fill="#59636e">Personal data out before the LLM call. Names back only on your machine.</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26">
+    <rect x="64" y="196" width="1152" height="84" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+    <text x="96" y="248" fill="#9a6700">Tavren Quillo Velañeda</text>
+    <text x="392" y="248" fill="#59636e">&#8594;</text>
+    <text x="432" y="248" fill="#0969da">[STUDENT_A01]</text>
+    <text x="680" y="248" fill="#9a6700">600 00 00 01</text>
+    <text x="882" y="248" fill="#59636e">&#8594;</text>
+    <text x="922" y="248" fill="#0969da">[PHONE_01]</text>
+  </g>
+</svg>

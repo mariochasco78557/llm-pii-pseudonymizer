@@ -1,0 +1,222 @@
+<svg class="rich-terminal" viewBox="0 0 1190 1148.0" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    .pseudo-demo-matrix {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .pseudo-demo-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .pseudo-demo-r1 { fill: #98a84b;font-weight: bold }
+.pseudo-demo-r2 { fill: #c5c8c6 }
+.pseudo-demo-r3 { fill: #c5c8c6;font-weight: bold }
+.pseudo-demo-r4 { fill: #d0b344;font-weight: bold }
+.pseudo-demo-r5 { fill: #68a0b3;font-weight: bold }
+.pseudo-demo-r6 { fill: #868887 }
+    </style>
+
+    <defs>
+    <clipPath id="pseudo-demo-clip-terminal">
+      <rect x="0" y="0" width="1170.1999999999998" height="1097.0" />
+    </clipPath>
+    <clipPath id="pseudo-demo-line-0">
+    <rect x="0" y="1.5" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-1">
+    <rect x="0" y="25.9" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-2">
+    <rect x="0" y="50.3" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-3">
+    <rect x="0" y="74.7" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-4">
+    <rect x="0" y="99.1" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-5">
+    <rect x="0" y="123.5" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-6">
+    <rect x="0" y="147.9" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-7">
+    <rect x="0" y="172.3" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-8">
+    <rect x="0" y="196.7" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-9">
+    <rect x="0" y="221.1" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-10">
+    <rect x="0" y="245.5" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-11">
+    <rect x="0" y="269.9" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-12">
+    <rect x="0" y="294.3" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-13">
+    <rect x="0" y="318.7" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-14">
+    <rect x="0" y="343.1" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-15">
+    <rect x="0" y="367.5" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-16">
+    <rect x="0" y="391.9" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-17">
+    <rect x="0" y="416.3" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-18">
+    <rect x="0" y="440.7" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-19">
+    <rect x="0" y="465.1" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-20">
+    <rect x="0" y="489.5" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-21">
+    <rect x="0" y="513.9" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-22">
+    <rect x="0" y="538.3" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-23">
+    <rect x="0" y="562.7" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-24">
+    <rect x="0" y="587.1" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-25">
+    <rect x="0" y="611.5" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-26">
+    <rect x="0" y="635.9" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-27">
+    <rect x="0" y="660.3" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-28">
+    <rect x="0" y="684.7" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-29">
+    <rect x="0" y="709.1" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-30">
+    <rect x="0" y="733.5" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-31">
+    <rect x="0" y="757.9" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-32">
+    <rect x="0" y="782.3" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-33">
+    <rect x="0" y="806.7" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-34">
+    <rect x="0" y="831.1" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-35">
+    <rect x="0" y="855.5" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-36">
+    <rect x="0" y="879.9" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-37">
+    <rect x="0" y="904.3" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-38">
+    <rect x="0" y="928.7" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-39">
+    <rect x="0" y="953.1" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-40">
+    <rect x="0" y="977.5" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-41">
+    <rect x="0" y="1001.9" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-42">
+    <rect x="0" y="1026.3" width="1171.2" height="24.65"/>
+            </clipPath>
+<clipPath id="pseudo-demo-line-43">
+    <rect x="0" y="1050.7" width="1171.2" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1188" height="1146" rx="8"/><text class="pseudo-demo-title" fill="#c5c8c6" text-anchor="middle" x="594" y="27">pseudo&#160;demo&#160;(offline,&#160;fictional&#160;data)</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#pseudo-demo-clip-terminal)">
+    
+    <g class="pseudo-demo-matrix">
+    <text class="pseudo-demo-r1" x="0" y="20" textLength="158.6" clip-path="url(#pseudo-demo-line-0)">$&#160;pseudo&#160;demo</text><text class="pseudo-demo-r2" x="1171.2" y="20" textLength="12.2" clip-path="url(#pseudo-demo-line-0)">
+</text><text class="pseudo-demo-r3" x="0" y="44.4" textLength="683.2" clip-path="url(#pseudo-demo-line-1)">1.&#160;Input&#160;(stays&#160;on&#160;this&#160;machine;&#160;detections&#160;highlighted)</text><text class="pseudo-demo-r2" x="1171.2" y="44.4" textLength="12.2" clip-path="url(#pseudo-demo-line-1)">
+</text><text class="pseudo-demo-r2" x="0" y="68.8" textLength="219.6" clip-path="url(#pseudo-demo-line-2)">Buenos&#160;días,&#160;Sra.&#160;</text><text class="pseudo-demo-r4" x="219.6" y="68.8" textLength="85.4" clip-path="url(#pseudo-demo-line-2)">Irvasen</text><text class="pseudo-demo-r2" x="305" y="68.8" textLength="12.2" clip-path="url(#pseudo-demo-line-2)">:</text><text class="pseudo-demo-r2" x="1171.2" y="68.8" textLength="12.2" clip-path="url(#pseudo-demo-line-2)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="93.2" textLength="12.2" clip-path="url(#pseudo-demo-line-3)">
+</text><text class="pseudo-demo-r2" x="0" y="117.6" textLength="48.8" clip-path="url(#pseudo-demo-line-4)">Soy&#160;</text><text class="pseudo-demo-r4" x="48.8" y="117.6" textLength="292.8" clip-path="url(#pseudo-demo-line-4)">Dovessa&#160;Velañeda&#160;Pelvaro</text><text class="pseudo-demo-r2" x="341.6" y="117.6" textLength="134.2" clip-path="url(#pseudo-demo-line-4)">,&#160;madre&#160;de&#160;</text><text class="pseudo-demo-r4" x="475.8" y="117.6" textLength="158.6" clip-path="url(#pseudo-demo-line-4)">Tavren&#160;Quillo</text><text class="pseudo-demo-r2" x="634.4" y="117.6" textLength="244" clip-path="url(#pseudo-demo-line-4)">.&#160;Le&#160;escribo&#160;porque&#160;</text><text class="pseudo-demo-r4" x="878.4" y="117.6" textLength="73.2" clip-path="url(#pseudo-demo-line-4)">Tavren</text><text class="pseudo-demo-r2" x="951.6" y="117.6" textLength="36.6" clip-path="url(#pseudo-demo-line-4)">&#160;no</text><text class="pseudo-demo-r2" x="1171.2" y="117.6" textLength="12.2" clip-path="url(#pseudo-demo-line-4)">
+</text><text class="pseudo-demo-r2" x="0" y="142" textLength="768.6" clip-path="url(#pseudo-demo-line-5)">podrá&#160;venir&#160;el&#160;jueves&#160;a&#160;TECH-1A:&#160;tiene&#160;cita&#160;médica&#160;a&#160;las&#160;10:00.</text><text class="pseudo-demo-r2" x="1171.2" y="142" textLength="12.2" clip-path="url(#pseudo-demo-line-5)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="166.4" textLength="12.2" clip-path="url(#pseudo-demo-line-6)">
+</text><text class="pseudo-demo-r2" x="0" y="190.8" textLength="402.6" clip-path="url(#pseudo-demo-line-7)">Desde&#160;esta&#160;semana&#160;mi&#160;teléfono&#160;es&#160;</text><text class="pseudo-demo-r4" x="402.6" y="190.8" textLength="146.4" clip-path="url(#pseudo-demo-line-7)">600&#160;00&#160;00&#160;01</text><text class="pseudo-demo-r2" x="549" y="190.8" textLength="329.4" clip-path="url(#pseudo-demo-line-7)">&#160;y&#160;el&#160;correo&#160;de&#160;la&#160;familia,</text><text class="pseudo-demo-r2" x="1171.2" y="190.8" textLength="12.2" clip-path="url(#pseudo-demo-line-7)">
+</text><text class="pseudo-demo-r4" x="0" y="215.2" textLength="317.2" clip-path="url(#pseudo-demo-line-8)">familia.quillo@example.org</text><text class="pseudo-demo-r2" x="317.2" y="215.2" textLength="158.6" clip-path="url(#pseudo-demo-line-8)">.&#160;Su&#160;hermana&#160;</text><text class="pseudo-demo-r4" x="475.8" y="215.2" textLength="85.4" clip-path="url(#pseudo-demo-line-8)">Marisel</text><text class="pseudo-demo-r2" x="561.2" y="215.2" textLength="195.2" clip-path="url(#pseudo-demo-line-8)">&#160;sí&#160;irá&#160;a&#160;clase.</text><text class="pseudo-demo-r2" x="1171.2" y="215.2" textLength="12.2" clip-path="url(#pseudo-demo-line-8)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="239.6" textLength="12.2" clip-path="url(#pseudo-demo-line-9)">
+</text><text class="pseudo-demo-r2" x="0" y="264" textLength="585.6" clip-path="url(#pseudo-demo-line-10)">Para&#160;la&#160;salida&#160;del&#160;viernes,&#160;el&#160;DNI&#160;de&#160;su&#160;padre,&#160;</text><text class="pseudo-demo-r4" x="585.6" y="264" textLength="170.8" clip-path="url(#pseudo-demo-line-10)">Galvane&#160;Quillo</text><text class="pseudo-demo-r2" x="756.4" y="264" textLength="61" clip-path="url(#pseudo-demo-line-10)">,&#160;es&#160;</text><text class="pseudo-demo-r4" x="817.4" y="264" textLength="109.8" clip-path="url(#pseudo-demo-line-10)">12345678Z</text><text class="pseudo-demo-r2" x="927.2" y="264" textLength="12.2" clip-path="url(#pseudo-demo-line-10)">.</text><text class="pseudo-demo-r2" x="1171.2" y="264" textLength="12.2" clip-path="url(#pseudo-demo-line-10)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="288.4" textLength="12.2" clip-path="url(#pseudo-demo-line-11)">
+</text><text class="pseudo-demo-r2" x="0" y="312.8" textLength="122" clip-path="url(#pseudo-demo-line-12)">Un&#160;saludo,</text><text class="pseudo-demo-r2" x="1171.2" y="312.8" textLength="12.2" clip-path="url(#pseudo-demo-line-12)">
+</text><text class="pseudo-demo-r4" x="0" y="337.2" textLength="195.2" clip-path="url(#pseudo-demo-line-13)">Dovessa&#160;Velañeda</text><text class="pseudo-demo-r2" x="1171.2" y="337.2" textLength="12.2" clip-path="url(#pseudo-demo-line-13)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="361.6" textLength="12.2" clip-path="url(#pseudo-demo-line-14)">
+</text><text class="pseudo-demo-r3" x="0" y="386" textLength="268.4" clip-path="url(#pseudo-demo-line-15)">2.&#160;What&#160;the&#160;model&#160;sees</text><text class="pseudo-demo-r2" x="1171.2" y="386" textLength="12.2" clip-path="url(#pseudo-demo-line-15)">
+</text><text class="pseudo-demo-r2" x="0" y="410.4" textLength="219.6" clip-path="url(#pseudo-demo-line-16)">Buenos&#160;días,&#160;Sra.&#160;</text><text class="pseudo-demo-r5" x="219.6" y="410.4" textLength="146.4" clip-path="url(#pseudo-demo-line-16)">[PERSON_P01]</text><text class="pseudo-demo-r2" x="366" y="410.4" textLength="12.2" clip-path="url(#pseudo-demo-line-16)">:</text><text class="pseudo-demo-r2" x="1171.2" y="410.4" textLength="12.2" clip-path="url(#pseudo-demo-line-16)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="434.8" textLength="12.2" clip-path="url(#pseudo-demo-line-17)">
+</text><text class="pseudo-demo-r2" x="0" y="459.2" textLength="48.8" clip-path="url(#pseudo-demo-line-18)">Soy&#160;</text><text class="pseudo-demo-r5" x="48.8" y="459.2" textLength="170.8" clip-path="url(#pseudo-demo-line-18)">[GUARDIAN_G01]</text><text class="pseudo-demo-r2" x="219.6" y="459.2" textLength="134.2" clip-path="url(#pseudo-demo-line-18)">,&#160;madre&#160;de&#160;</text><text class="pseudo-demo-r5" x="353.8" y="459.2" textLength="158.6" clip-path="url(#pseudo-demo-line-18)">[STUDENT_A01]</text><text class="pseudo-demo-r2" x="512.4" y="459.2" textLength="244" clip-path="url(#pseudo-demo-line-18)">.&#160;Le&#160;escribo&#160;porque&#160;</text><text class="pseudo-demo-r5" x="756.4" y="459.2" textLength="146.4" clip-path="url(#pseudo-demo-line-18)">[PERSON_P02]</text><text class="pseudo-demo-r2" x="902.8" y="459.2" textLength="36.6" clip-path="url(#pseudo-demo-line-18)">&#160;no</text><text class="pseudo-demo-r2" x="1171.2" y="459.2" textLength="12.2" clip-path="url(#pseudo-demo-line-18)">
+</text><text class="pseudo-demo-r2" x="0" y="483.6" textLength="768.6" clip-path="url(#pseudo-demo-line-19)">podrá&#160;venir&#160;el&#160;jueves&#160;a&#160;TECH-1A:&#160;tiene&#160;cita&#160;médica&#160;a&#160;las&#160;10:00.</text><text class="pseudo-demo-r2" x="1171.2" y="483.6" textLength="12.2" clip-path="url(#pseudo-demo-line-19)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="508" textLength="12.2" clip-path="url(#pseudo-demo-line-20)">
+</text><text class="pseudo-demo-r2" x="0" y="532.4" textLength="402.6" clip-path="url(#pseudo-demo-line-21)">Desde&#160;esta&#160;semana&#160;mi&#160;teléfono&#160;es&#160;</text><text class="pseudo-demo-r5" x="402.6" y="532.4" textLength="122" clip-path="url(#pseudo-demo-line-21)">[PHONE_01]</text><text class="pseudo-demo-r2" x="524.6" y="532.4" textLength="329.4" clip-path="url(#pseudo-demo-line-21)">&#160;y&#160;el&#160;correo&#160;de&#160;la&#160;familia,</text><text class="pseudo-demo-r2" x="1171.2" y="532.4" textLength="12.2" clip-path="url(#pseudo-demo-line-21)">
+</text><text class="pseudo-demo-r5" x="0" y="556.8" textLength="122" clip-path="url(#pseudo-demo-line-22)">[EMAIL_01]</text><text class="pseudo-demo-r2" x="122" y="556.8" textLength="158.6" clip-path="url(#pseudo-demo-line-22)">.&#160;Su&#160;hermana&#160;</text><text class="pseudo-demo-r5" x="280.6" y="556.8" textLength="146.4" clip-path="url(#pseudo-demo-line-22)">[PERSON_P03]</text><text class="pseudo-demo-r2" x="427" y="556.8" textLength="195.2" clip-path="url(#pseudo-demo-line-22)">&#160;sí&#160;irá&#160;a&#160;clase.</text><text class="pseudo-demo-r2" x="1171.2" y="556.8" textLength="12.2" clip-path="url(#pseudo-demo-line-22)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="581.2" textLength="12.2" clip-path="url(#pseudo-demo-line-23)">
+</text><text class="pseudo-demo-r2" x="0" y="605.6" textLength="585.6" clip-path="url(#pseudo-demo-line-24)">Para&#160;la&#160;salida&#160;del&#160;viernes,&#160;el&#160;DNI&#160;de&#160;su&#160;padre,&#160;</text><text class="pseudo-demo-r5" x="585.6" y="605.6" textLength="170.8" clip-path="url(#pseudo-demo-line-24)">[GUARDIAN_G02]</text><text class="pseudo-demo-r2" x="756.4" y="605.6" textLength="61" clip-path="url(#pseudo-demo-line-24)">,&#160;es&#160;</text><text class="pseudo-demo-r5" x="817.4" y="605.6" textLength="85.4" clip-path="url(#pseudo-demo-line-24)">[ID_01]</text><text class="pseudo-demo-r2" x="902.8" y="605.6" textLength="12.2" clip-path="url(#pseudo-demo-line-24)">.</text><text class="pseudo-demo-r2" x="1171.2" y="605.6" textLength="12.2" clip-path="url(#pseudo-demo-line-24)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="630" textLength="12.2" clip-path="url(#pseudo-demo-line-25)">
+</text><text class="pseudo-demo-r2" x="0" y="654.4" textLength="122" clip-path="url(#pseudo-demo-line-26)">Un&#160;saludo,</text><text class="pseudo-demo-r2" x="1171.2" y="654.4" textLength="12.2" clip-path="url(#pseudo-demo-line-26)">
+</text><text class="pseudo-demo-r5" x="0" y="678.8" textLength="170.8" clip-path="url(#pseudo-demo-line-27)">[GUARDIAN_G01]</text><text class="pseudo-demo-r2" x="1171.2" y="678.8" textLength="12.2" clip-path="url(#pseudo-demo-line-27)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="703.2" textLength="12.2" clip-path="url(#pseudo-demo-line-28)">
+</text><text class="pseudo-demo-r3" x="0" y="727.6" textLength="622.2" clip-path="url(#pseudo-demo-line-29)">3.&#160;Model&#160;answer&#160;(mock&#160;adapter,&#160;still&#160;pseudonymized)</text><text class="pseudo-demo-r2" x="1171.2" y="727.6" textLength="12.2" clip-path="url(#pseudo-demo-line-29)">
+</text><text class="pseudo-demo-r2" x="0" y="752" textLength="268.4" clip-path="url(#pseudo-demo-line-30)">Summary:&#160;message&#160;from&#160;</text><text class="pseudo-demo-r5" x="268.4" y="752" textLength="170.8" clip-path="url(#pseudo-demo-line-30)">[GUARDIAN_G01]</text><text class="pseudo-demo-r2" x="439.2" y="752" textLength="85.4" clip-path="url(#pseudo-demo-line-30)">&#160;about&#160;</text><text class="pseudo-demo-r5" x="524.6" y="752" textLength="158.6" clip-path="url(#pseudo-demo-line-30)">[STUDENT_A01]</text><text class="pseudo-demo-r2" x="683.2" y="752" textLength="12.2" clip-path="url(#pseudo-demo-line-30)">.</text><text class="pseudo-demo-r2" x="1171.2" y="752" textLength="12.2" clip-path="url(#pseudo-demo-line-30)">
+</text><text class="pseudo-demo-r2" x="0" y="776.4" textLength="292.8" clip-path="url(#pseudo-demo-line-31)">Other&#160;people&#160;mentioned:&#160;</text><text class="pseudo-demo-r5" x="292.8" y="776.4" textLength="146.4" clip-path="url(#pseudo-demo-line-31)">[PERSON_P01]</text><text class="pseudo-demo-r2" x="439.2" y="776.4" textLength="24.4" clip-path="url(#pseudo-demo-line-31)">,&#160;</text><text class="pseudo-demo-r5" x="463.6" y="776.4" textLength="146.4" clip-path="url(#pseudo-demo-line-31)">[PERSON_P02]</text><text class="pseudo-demo-r2" x="610" y="776.4" textLength="24.4" clip-path="url(#pseudo-demo-line-31)">,&#160;</text><text class="pseudo-demo-r5" x="634.4" y="776.4" textLength="146.4" clip-path="url(#pseudo-demo-line-31)">[PERSON_P03]</text><text class="pseudo-demo-r2" x="780.8" y="776.4" textLength="12.2" clip-path="url(#pseudo-demo-line-31)">.</text><text class="pseudo-demo-r2" x="1171.2" y="776.4" textLength="12.2" clip-path="url(#pseudo-demo-line-31)">
+</text><text class="pseudo-demo-r2" x="0" y="800.8" textLength="561.2" clip-path="url(#pseudo-demo-line-32)">Contact&#160;details&#160;present:&#160;3&#160;(EMAIL,&#160;ID,&#160;PHONE).</text><text class="pseudo-demo-r2" x="1171.2" y="800.8" textLength="12.2" clip-path="url(#pseudo-demo-line-32)">
+</text><text class="pseudo-demo-r2" x="0" y="825.2" textLength="366" clip-path="url(#pseudo-demo-line-33)">Suggested&#160;next&#160;step:&#160;reply&#160;to&#160;</text><text class="pseudo-demo-r5" x="366" y="825.2" textLength="170.8" clip-path="url(#pseudo-demo-line-33)">[GUARDIAN_G01]</text><text class="pseudo-demo-r2" x="536.8" y="825.2" textLength="305" clip-path="url(#pseudo-demo-line-33)">&#160;and&#160;confirm&#160;the&#160;absence.</text><text class="pseudo-demo-r2" x="1171.2" y="825.2" textLength="12.2" clip-path="url(#pseudo-demo-line-33)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="849.6" textLength="12.2" clip-path="url(#pseudo-demo-line-34)">
+</text><text class="pseudo-demo-r3" x="0" y="874" textLength="524.6" clip-path="url(#pseudo-demo-line-35)">4.&#160;Restored&#160;locally,&#160;scoped&#160;to&#160;this&#160;request</text><text class="pseudo-demo-r2" x="1171.2" y="874" textLength="12.2" clip-path="url(#pseudo-demo-line-35)">
+</text><text class="pseudo-demo-r2" x="0" y="898.4" textLength="817.4" clip-path="url(#pseudo-demo-line-36)">Summary:&#160;message&#160;from&#160;Dovessa&#160;Velañeda&#160;Pelvaro&#160;about&#160;Tavren&#160;Quillo.</text><text class="pseudo-demo-r2" x="1171.2" y="898.4" textLength="12.2" clip-path="url(#pseudo-demo-line-36)">
+</text><text class="pseudo-demo-r2" x="0" y="922.8" textLength="597.8" clip-path="url(#pseudo-demo-line-37)">Other&#160;people&#160;mentioned:&#160;Irvasen,&#160;Tavren,&#160;Marisel.</text><text class="pseudo-demo-r2" x="1171.2" y="922.8" textLength="12.2" clip-path="url(#pseudo-demo-line-37)">
+</text><text class="pseudo-demo-r2" x="0" y="947.2" textLength="561.2" clip-path="url(#pseudo-demo-line-38)">Contact&#160;details&#160;present:&#160;3&#160;(EMAIL,&#160;ID,&#160;PHONE).</text><text class="pseudo-demo-r2" x="1171.2" y="947.2" textLength="12.2" clip-path="url(#pseudo-demo-line-38)">
+</text><text class="pseudo-demo-r2" x="0" y="971.6" textLength="866.2" clip-path="url(#pseudo-demo-line-39)">Suggested&#160;next&#160;step:&#160;reply&#160;to&#160;Dovessa&#160;Velañeda&#160;and&#160;confirm&#160;the&#160;absence.</text><text class="pseudo-demo-r2" x="1171.2" y="971.6" textLength="12.2" clip-path="url(#pseudo-demo-line-39)">
+</text><text class="pseudo-demo-r2" x="1171.2" y="996" textLength="12.2" clip-path="url(#pseudo-demo-line-40)">
+</text><text class="pseudo-demo-r3" x="0" y="1020.4" textLength="195.2" clip-path="url(#pseudo-demo-line-41)">5.&#160;Vault&#160;on&#160;disk</text><text class="pseudo-demo-r2" x="1171.2" y="1020.4" textLength="12.2" clip-path="url(#pseudo-demo-line-41)">
+</text><text class="pseudo-demo-r2" x="0" y="1044.8" textLength="793" clip-path="url(#pseudo-demo-line-42)">vault.age:&#160;1795&#160;bytes,&#160;mode&#160;0o600,&#160;header&#160;&#x27;age-encryption.org/v1&#x27;</text><text class="pseudo-demo-r2" x="1171.2" y="1044.8" textLength="12.2" clip-path="url(#pseudo-demo-line-42)">
+</text><text class="pseudo-demo-r2" x="0" y="1069.2" textLength="390.4" clip-path="url(#pseudo-demo-line-43)">roster&#160;names&#160;found&#160;in&#160;the&#160;file:&#160;</text><text class="pseudo-demo-r1" x="390.4" y="1069.2" textLength="256.2" clip-path="url(#pseudo-demo-line-43)">0&#160;names&#160;in&#160;clear&#160;text</text><text class="pseudo-demo-r2" x="1171.2" y="1069.2" textLength="12.2" clip-path="url(#pseudo-demo-line-43)">
+</text><text class="pseudo-demo-r6" x="0" y="1093.6" textLength="817.4" clip-path="url(#pseudo-demo-line-44)">request&#160;638dc33a:&#160;validation&#160;pass,&#160;136&#160;tokens&#160;in,&#160;cost&#160;$0.00&#160;(mock)</text><text class="pseudo-demo-r2" x="1171.2" y="1093.6" textLength="12.2" clip-path="url(#pseudo-demo-line-44)">
+</text>
+    </g>
+    </g>
+</svg>

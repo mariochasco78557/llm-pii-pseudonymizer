@@ -1,0 +1,11 @@
+person_id,role,given_names,surname1,surname2,aliases
+s01,student,Tavren,Quillo,Velañeda,
+s02,student,Marisel,Quillo,Velañeda,
+s03,student,Blanca,Doveta,Valquist,
+s04,student,Lúvena,Lustrano,Peñaverd,
+s05,student,Jarvel Ostrin,Marvecho,Tolvarés,Jarvo
+g01,guardian,Dovessa,Velañeda,Pelvaro,
+g02,guardian,Galvane,Quillo,Jalmeta,
+g03,guardian,Hestra,Valquist,Galdabri,
+t01,staff,Ulrena,Irvasen,Dolmaré,
+t02,staff,Tolvine,Ferrovel,Olmavet,
